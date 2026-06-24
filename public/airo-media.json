@@ -1,0 +1,283 @@
+{
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://isteam.test-wsimg.com/getty/1323757992",
+    "searchQuery": "sustainable fashion woman natural linen outdoor editorial warm tones",
+    "alternatives": [
+      "https://isteam.test-wsimg.com/getty/2257028567",
+      "https://isteam.test-wsimg.com/getty/2226836232",
+      "https://isteam.test-wsimg.com/getty/2168042526",
+      "https://isteam.test-wsimg.com/getty/2196251040"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-08T14:41:39.398Z",
+    "lastUpdated": "2026-06-08T14:41:39.398Z",
+    "gettyId": "1323757992",
+    "alternativeGettyIds": [
+      "2257028567",
+      "2226836232",
+      "2168042526",
+      "2196251040"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "minimumSize": "x_large"
+  },
+  "pages/home/featured-large": {
+    "mediaType": "image",
+    "currentUrl": "https://isteam.test-wsimg.com/getty/2161896286",
+    "searchQuery": "sustainable boutique clothing woman earthy tones slow fashion editorial",
+    "alternatives": [
+      "https://isteam.test-wsimg.com/getty/1152057561",
+      "https://isteam.test-wsimg.com/getty/2133368864",
+      "https://isteam.test-wsimg.com/getty/1325959338"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-08T14:41:41.441Z",
+    "lastUpdated": "2026-06-08T14:41:41.441Z",
+    "gettyId": "2161896286",
+    "alternativeGettyIds": [
+      "1152057561",
+      "2133368864",
+      "1325959338"
+    ],
+    "requestedSize": {
+      "width": 700,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography"
+  },
+  "pages/home/featured-card-1": {
+    "mediaType": "image",
+    "currentUrl": "https://isteam.test-wsimg.com/getty/1657460312",
+    "searchQuery": "linen dress natural fabric texture close up fashion editorial",
+    "alternatives": [
+      "https://isteam.test-wsimg.com/getty/2267345286",
+      "https://isteam.test-wsimg.com/getty/1402342748",
+      "https://isteam.test-wsimg.com/getty/1408623919"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-08T14:41:42.586Z",
+    "lastUpdated": "2026-06-08T14:41:42.586Z",
+    "gettyId": "1657460312",
+    "alternativeGettyIds": [
+      "2267345286",
+      "1402342748",
+      "1408623919"
+    ],
+    "requestedSize": {
+      "width": 500,
+      "height": 650,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography"
+  },
+  "pages/home/featured-card-2": {
+    "mediaType": "image",
+    "currentUrl": "https://isteam.test-wsimg.com/getty/2186975392",
+    "searchQuery": "sustainable fashion woman terracotta earthy tones outdoor natural light",
+    "alternatives": [
+      "https://isteam.test-wsimg.com/getty/1402283755",
+      "https://isteam.test-wsimg.com/getty/2254631066",
+      "https://isteam.test-wsimg.com/getty/1837837932"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-08T14:41:44.491Z",
+    "lastUpdated": "2026-06-08T14:41:44.491Z",
+    "gettyId": "2186975392",
+    "alternativeGettyIds": [
+      "1402283755",
+      "2254631066",
+      "1837837932"
+    ],
+    "requestedSize": {
+      "width": 500,
+      "height": 650,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography"
+  },
+  "pages/home/featured-card-3": {
+    "mediaType": "image",
+    "currentUrl": "https://isteam.test-wsimg.com/getty/1498647703",
+    "searchQuery": "organic cotton knitwear woman stone wall natural setting fashion",
+    "alternatives": [
+      "https://isteam.test-wsimg.com/getty/2277155895",
+      "https://isteam.test-wsimg.com/getty/2262164593",
+      "https://isteam.test-wsimg.com/getty/2271967297"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-08T14:41:46.038Z",
+    "lastUpdated": "2026-06-08T14:41:46.038Z",
+    "gettyId": "1498647703",
+    "alternativeGettyIds": [
+      "2277155895",
+      "2262164593",
+      "2271967297"
+    ],
+    "requestedSize": {
+      "width": 500,
+      "height": 650,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography"
+  },
+  "pages/home/brand-story": {
+    "mediaType": "image",
+    "currentUrl": "https://isteam.test-wsimg.com/getty/1336419387",
+    "searchQuery": "sustainable textile atelier natural dye fabric linen earthy workshop",
+    "alternatives": [
+      "https://isteam.test-wsimg.com/getty/2159466854",
+      "https://isteam.test-wsimg.com/getty/908633362",
+      "https://isteam.test-wsimg.com/getty/1828444199"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-08T14:41:47.669Z",
+    "lastUpdated": "2026-06-08T14:41:47.669Z",
+    "gettyId": "1336419387",
+    "alternativeGettyIds": [
+      "2159466854",
+      "908633362",
+      "1828444199"
+    ],
+    "requestedSize": {
+      "width": 900,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography"
+  },
+  "pages/home/values-texture": {
+    "mediaType": "image",
+    "currentUrl": "https://isteam.test-wsimg.com/getty/121306506",
+    "searchQuery": "natural linen fabric texture close up organic material earthy",
+    "alternatives": [
+      "https://isteam.test-wsimg.com/getty/1129019824",
+      "https://isteam.test-wsimg.com/getty/1369596403"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-08T14:41:49.314Z",
+    "lastUpdated": "2026-06-08T14:41:49.314Z",
+    "gettyId": "121306506",
+    "alternativeGettyIds": [
+      "1129019824",
+      "1369596403"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "moods": "natural,warm",
+    "graphicalStyles": "photography"
+  },
+  "logo/primary": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/transparent-d8f2d65dfc272b73781000b544369299/logo-maison-elara-d8f2d6.png",
+    "searchQuery": "A refined Parisian boutique wordmark for \"Maison Elara\" — elegant mixed serif le",
+    "alternatives": [],
+    "solidUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/transparent-d8f2d65dfc272b73781000b544369299/logo-maison-elara-d8f2d6.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/solid-2f0c277a3516327f7097594876c4aecd/logo-maison-elara-2f0c27.png"
+    },
+    "reversedUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/transparent-d8f2d65dfc272b73781000b544369299/logo-maison-elara-d8f2d6.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/reversed-3ed036d097b6e728bc473b17d46d511c/logo-maison-elara-3ed036.png"
+    },
+    "reversedSolidUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/transparent-d8f2d65dfc272b73781000b544369299/logo-maison-elara-d8f2d6.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/reversed-solid-661569e9338f1436ee0878c5c1c97182/logo-maison-elara-661569.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/transparent-d8f2d65dfc272b73781000b544369299/logo-maison-elara-d8f2d6.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/mockup-2b6aa3fbfcdf7f9dcfeefd904369c451/logo-maison-elara-2b6aa3.png"
+    },
+    "landscapeMockupUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/transparent-d8f2d65dfc272b73781000b544369299/logo-maison-elara-d8f2d6.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/landscape-mockup-897740acd8bf147b417db67934ffd71d/logo-maison-elara-897740.png"
+    },
+    "logoSourceMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/transparent-d8f2d65dfc272b73781000b544369299/logo-maison-elara-d8f2d6.png": {
+        "sessionId": "551e8d5e-a964-45c1-a84b-d39622bfacd7",
+        "logoId": "d8f2d65d"
+      }
+    },
+    "userModified": true,
+    "createdAt": "2026-06-08T14:44:06.028Z",
+    "lastUpdated": "2026-06-24T12:41:38.129Z"
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-transparent-c46c22cf9e95a6ec3de969b6564ec615/logo-maison-elara-c46c22.png",
+    "searchQuery": "A refined Parisian boutique wordmark for \"Maison Elara\" — elegant mixed serif le",
+    "alternatives": [],
+    "solidUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-transparent-c46c22cf9e95a6ec3de969b6564ec615/logo-maison-elara-c46c22.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-solid-7857b24eb8254004aeea46bbbf6b079b/logo-maison-elara-7857b2.png"
+    },
+    "reversedUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-transparent-c46c22cf9e95a6ec3de969b6564ec615/logo-maison-elara-c46c22.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-reversed-c819f599d6f8746065ca02186ffc77d7/logo-maison-elara-c819f5.png"
+    },
+    "reversedSolidUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-transparent-c46c22cf9e95a6ec3de969b6564ec615/logo-maison-elara-c46c22.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-reversed-solid-68b67c4580024839c4c4c3db945bfb30/logo-maison-elara-68b67c.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-transparent-c46c22cf9e95a6ec3de969b6564ec615/logo-maison-elara-c46c22.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-mockup-905cb3454f886ef487a1a7fc331905e7/logo-maison-elara-905cb3.png"
+    },
+    "landscapeMockupUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-transparent-c46c22cf9e95a6ec3de969b6564ec615/logo-maison-elara-c46c22.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-mockup-905cb3454f886ef487a1a7fc331905e7/logo-maison-elara-905cb3.png"
+    },
+    "logoSourceMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/horizontal-transparent-c46c22cf9e95a6ec3de969b6564ec615/logo-maison-elara-c46c22.png": {
+        "sessionId": "551e8d5e-a964-45c1-a84b-d39622bfacd7",
+        "logoId": "d8f2d65d"
+      }
+    },
+    "userModified": true,
+    "createdAt": "2026-06-08T14:44:06.028Z",
+    "lastUpdated": "2026-06-18T14:07:28.820Z"
+  },
+  "logo/vertical": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-transparent-2a2759d8328c76051893d266976b2e89/logo-maison-elara-2a2759.png",
+    "searchQuery": "A refined Parisian boutique wordmark for \"Maison Elara\" — elegant mixed serif le",
+    "alternatives": [],
+    "solidUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-transparent-2a2759d8328c76051893d266976b2e89/logo-maison-elara-2a2759.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-solid-82b04137137540fd6951f3d7cfd756f6/logo-maison-elara-82b041.png"
+    },
+    "reversedUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-transparent-2a2759d8328c76051893d266976b2e89/logo-maison-elara-2a2759.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-reversed-baf3e82bf5aede45a82cc9c91317b7cf/logo-maison-elara-baf3e8.png"
+    },
+    "reversedSolidUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-transparent-2a2759d8328c76051893d266976b2e89/logo-maison-elara-2a2759.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-reversed-solid-1a7004545f78f1a341027c6cf2992a2a/logo-maison-elara-1a7004.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-transparent-2a2759d8328c76051893d266976b2e89/logo-maison-elara-2a2759.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-mockup-2aea47658b77059b778ac04f53245ce0/logo-maison-elara-2aea47.png"
+    },
+    "landscapeMockupUrlMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-transparent-2a2759d8328c76051893d266976b2e89/logo-maison-elara-2a2759.png": "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-mockup-2aea47658b77059b778ac04f53245ce0/logo-maison-elara-2aea47.png"
+    },
+    "logoSourceMap": {
+      "https://isteam.test-wsimg.com/genai-assistant/logoagent/customer/ca6cba1d-e8b8-4929-a2d1-78a38142be87/session/551e8d5e-a964-45c1-a84b-d39622bfacd7/vertical-transparent-2a2759d8328c76051893d266976b2e89/logo-maison-elara-2a2759.png": {
+        "sessionId": "551e8d5e-a964-45c1-a84b-d39622bfacd7",
+        "logoId": "d8f2d65d"
+      }
+    },
+    "userModified": true,
+    "createdAt": "2026-06-08T14:44:06.028Z",
+    "lastUpdated": "2026-06-18T14:07:31.641Z"
+  }
+}
